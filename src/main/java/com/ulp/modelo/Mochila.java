@@ -33,6 +33,14 @@ public class Mochila {
         this.capacidad += extra;
     }
 
+    public boolean contiene(Movil obj) {
+        return items.contains(obj);
+    }
+
+    public void removerItem(Movil obj) {
+        items.remove(obj);
+    }
+
     public int getCapacidad() {
         return capacidad;
     }

@@ -43,8 +43,8 @@ public class MochilaTest {
     }
 
     @Test
-    @DisplayName("Guardar 3 objetos con la mochi vacia")
-    void testMochila_Guardar3Cosas() {
+    @DisplayName("Caso A: Guardar 3 objetos con la mochi vacia")
+    void testGuardarObjetosHastaLimite() {
         assertTrue(heroe.guardarObjeto(manzana), "Guarda la manzana");
         assertTrue(heroe.guardarObjeto(pera), "Guarda la pera");
         assertTrue(heroe.guardarObjeto(queso), "Guarda el queso");
@@ -52,8 +52,8 @@ public class MochilaTest {
     }
 
     @Test
-    @DisplayName("Guardar 1 objeto con la mochi llena")
-    void testMochila_MochilaLlena() {
+    @DisplayName("Caso B: Rechazar guardar, supera el limite")
+    void testRechazarGuardarAlSuperarLimite() {
         heroe.guardarObjeto(manzana);
         heroe.guardarObjeto(pera);
         heroe.guardarObjeto(queso);
@@ -63,8 +63,8 @@ public class MochilaTest {
     }
 
     @Test
-    @DisplayName("Agrandar la capacidad de la mochi y guardar el pan")
-    void testMochila_MochiGrandeYGuardar() {
+    @DisplayName("Caso C: Ampliar capacidad y guardar mas")
+    void testAmpliarCapacidad() {
         heroe.guardarObjeto(manzana);
         heroe.guardarObjeto(pera);
         heroe.guardarObjeto(queso);

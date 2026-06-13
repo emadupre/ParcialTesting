@@ -37,6 +37,17 @@ public abstract class Personaje {
         return vida;
     }
 
+    public void setVida(int vida) {
+        if (vida < 0) {
+            this.vida = 0;
+        } else if (vida > vidaMaxima) {
+            this.vida = vidaMaxima;
+        } else {
+            this.vida = vida;
+        }
+
+    }
+
     public int getCapacidadOfensiva() {
         return capacidadOfensiva;
     }

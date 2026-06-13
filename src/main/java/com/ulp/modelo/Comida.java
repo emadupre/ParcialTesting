@@ -11,10 +11,30 @@ package com.ulp.modelo;
 public class Comida extends Movil {
 
     private int cantidadCuracion;
+    private int usos;
 
     public Comida(String nombre, int cantidadCuracion) {
         super(nombre);
         this.cantidadCuracion = cantidadCuracion;
+        this.usos = 1;
+    }
+
+    public Comida(String nombre, int cantidadCuracion, int usos) {
+        super(nombre);
+        this.cantidadCuracion = cantidadCuracion;
+        this.usos = usos;
+    }
+
+    public int usar() {
+        if (usos > 0) {
+            usos--;
+            return cantidadCuracion;
+        }
+        return 0;
+    }
+
+    public int getUsos() {
+        return usos;
     }
 
     public int getCantidadCuracion() {
